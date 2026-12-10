@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rotaract Club of Mumbai Nova</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',Arial,sans-serif;
+}
+
+body{
+    background:#f5f9ff;
+    color:#222;
+}
+
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:12px 8%;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid rgba(255,255,255,0.3);
+}
+
+/* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:26px;
+    font-weight:800;
+    color:#005baa;
+}
+
+.logo img{
+    height:50px;
+    width:auto;
+}
+
+.logo span{
+    color:#f7b731;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    margin-left:25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#005baa;
+}
+
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:120px 8% 50px;
+
+    background:linear-gradient(135deg,#eaf4ff,#ffffff);
+
+    overflow:hidden;
+}
+
+.hero-text{
+    width:50%;
+    animation:slideLeft 1.2s ease;
+}
+
+.hero-text h1{
+    font-size:55px;
+    line-height:1.2;
+    color:#005baa;
+}
+
+.hero-text h1 span{
+    color:#f7b731;
+}
+
+.hero-text p{
+    margin:25px 0;
+    font-size:20px;
+    color:#555;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    background:linear-gradient(45deg,#005baa,#00a8ff);
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    box-shadow:0 10px 30px rgba(0,91,170,.3);
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 40px rgba(0,91,170,.5);
+}
+
+
+/* IMAGE SLIDER (7 images, 4 seconds each) */
+
+.slider{
+    width:45%;
+    height:500px;
+    position:relative;
+    overflow:hidden;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(0,0,0,.2);
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    animation:fade 28s infinite;
+}
+
+.slide:nth-child(1){ animation-delay:0s; }
+.slide:nth-child(2){ animation-delay:4s; }
+.slide:nth-child(3){ animation-delay:8s; }
+.slide:nth-child(4){ animation-delay:12s; }
+.slide:nth-child(5){ animation-delay:16s; }
+.slide:nth-child(6){ animation-delay:20s; }
+.slide:nth-child(7){ animation-delay:24s; }
+
+@keyframes fade{
+    0%{ opacity:0; }
+    3%{ opacity:1; }
+    14%{ opacity:1; }
+    18%{ opacity:0; }
+    100%{ opacity:0; }
+}
+
+
+/* SECTION STYLE */
+
+section{
+    padding:100px 8%;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.heading h2{
+    font-size:40px;
+    color:#005baa;
+}
+
+.heading p{
+    color:#777;
+}
+
+
+/* ANIMATION */
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-80px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        height:auto;
+        min-height:100vh;
+    }
+
+    .hero-text,
+    .slider{
+        width:100%;
+    }
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+    .slider{
+        margin-top:40px;
+        height:350px;
+    }
+
+    nav{
+        display:none;
+    }
+
+}
+
+@media(max-width:500px){
+
+    .logo{
+        font-size:18px;
+    }
+
+    .logo img{
+        height:40px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+    <img src="Images/logo.png" alt="RCMN Logo">
+    <div>Rotaract Club <span>Mumbai Nova</span></div>
+</div>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#team">Team</a>
+    <a href="#events">Events</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>
+Together We <span>Create Change</span>
+</h1>
+
+<p>
+Rotaract Club of Mumbai Nova is a youth-driven community
+working towards leadership, service, friendship and positive
+social impact.
+</p>
+
+<a href="#about" class="btn">
+Explore Our Journey
+</a>
+
+</div>
+
+<div class="slider">
+
+<img class="slide" src="Images/REFLECT/r1.jpg" alt="Reflect 1">
+<img class="slide" src="Images/REFLECT/r2.jpg" alt="Reflect 2">
+<img class="slide" src="Images/REFLECT/r3.jpg" alt="Reflect 3">
+<img class="slide" src="Images/REFLECT/r4.jpg" alt="Reflect 4">
+<img class="slide" src="Images/REFLECT/r5.jpg" alt="Reflect 5">
+<img class="slide" src="Images/REFLECT/r6.jpg" alt="Reflect 6">
+<img class="slide" src="Images/REFLECT/r7.jpg" alt="Reflect 7">
+
+</div>
+
+</section>
+
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<div class="heading">
+<h2>About Us</h2>
+<p>Rotaract Club of Mumbai Nova</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Who We Are</h3>
+<p>
+Rotaract Club of Mumbai Nova is a vibrant youth organization
+focused on community service, professional growth, leadership
+development and creating meaningful friendships.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Vision</h3>
+<p>
+To build a generation of young leaders who actively contribute
+towards a better society through innovation, compassion and service.
+</p>
+</div>
+
+<div class="card">
+<h3>Our Values</h3>
+<p>
+Leadership, integrity, teamwork, fellowship and service
+are the foundations that guide every initiative we undertake.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<style>
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.4s;
+    border-top:5px solid #005baa;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 50px rgba(0,91,170,.2);
+}
+
+.card h3{
+    font-size:25px;
+    color:#005baa;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#666;
+    line-height:1.8;
+}
+
+</style>
+
+
+
+<!-- MISSION SECTION -->
+
+<section id="mission">
+
+<div class="heading">
+<h2>Our Mission</h2>
+<p>Making a difference through action</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Community Service</h3>
+<p>
+Organizing initiatives that support education,
+healthcare, environment and underprivileged communities.
+</p>
+</div>
+
+<div class="card">
+<h3>Youth Leadership</h3>
+<p>
+Creating opportunities for young people to develop
+leadership skills and confidence.
+</p>
+</div>
+
+<div class="card">
+<h3>Social Awareness</h3>
+<p>
+Spreading awareness about important social issues
+through campaigns and events.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- PROJECT SECTION -->
+
+<section id="projects">
+
+<div class="heading">
+<h2>Our Projects</h2>
+<p>Initiatives that create real impact</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>AAROGYAM- Project Nayan</h3>
+<p>
+A free eye checkup drive for underpriveledged students with haring impairments.
+</p>
+</div>
+
+<div class="card">
+<h3>MOONLIGHT MYSTIQUE</h3>
+<p>
+A fun club service initiative to encourage team bonding.
+</p>
+</div>
+
+<div class="card">
+<h3>RCMN Pickleball Tournament</h3>
+<p>
+A sports initiatiative for all the pickleball enthusiasts.
+</p>
+</div>
+
+<div class="card">
+<h3>Artshala</h3>
+<p>
+A PIS Initiative where 100+ school kids participate in art competition.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<style>
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.stat{
+    background:linear-gradient(135deg,#005baa,#00a8ff);
+    color:white;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,91,170,.3);
+}
+
+.stat h2{
+    font-size:45px;
+}
+
+.stat p{
+    font-size:18px;
+}
+
+</style>
+
+
+
+<!-- BOARD MEMBERS SECTION -->
+
+<section id="team">
+
+<div class="heading">
+<h2>Our Team</h2>
+<p>Meet the leaders behind Rotaract Club of Mumbai Nova</p>
+</div>
+
+<div class="team-grid">
+
+<div class="member">
+<img src="Images/CORE 2026-27/palak.jpeg" alt="President">
+<h3>Rtr.Palak Dhami</h3>
+<p>President</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/d.jpeg" alt="Secretary">
+<h3>Rtr.Depinder Singh Thukral</h3>
+<p>Secretary</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/khushi.jpeg" alt="Vice President">
+<h3>Rtr.Khushi Gupta</h3>
+<p>Vice President</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/hussain.jpeg" alt="HRD Officer">
+<h3>Rtr.Hussain Udaipurwala</h3>
+<p>HRD Officer</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/siddhesh.jpeg" alt="Vice President">
+<h3>Rtr. Siddhesh Patil</h3>
+<p>Vice President</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/neeti.jpeg" alt="Sergeant-at-Arms">
+<h3>Rtr.Neeti Sangavi</h3>
+<p>Seargent-at-Arms</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/sahil.jpeg" alt="Treasurer">
+<h3>Rtr.Sahil Agarwal</h3>
+<p>Treasurer</p>
+</div>
+
+<div class="member">
+<img src="Images/CORE 2026-27/vidhi.jpeg" alt="Immediate Past President">
+<h3>Rtr.Vidhi Agarwal</h3>
+<p>Immediate Past President</p>
+</div>
+
+</div>
+
+</section>
+
+
+<style>
+
+/* 4 photos per row */
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:35px;
+}
+
+.member{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.member:hover{
+    transform:translateY(-12px);
+}
+
+.member img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.member h3{
+    color:#005baa;
+    margin:20px 10px 5px;
+    font-size:18px;
+}
+
+.member p{
+    padding-bottom:25px;
+    color:#777;
+}
+
+@media(max-width:900px){
+    .team-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+}
+
+@media(max-width:500px){
+    .team-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+
+
+
+<!-- EVENTS SECTION -->
+
+<section id="events">
+
+<div class="heading">
+<h2>Upcoming Events</h2>
+<p>Join us in creating meaningful experiences</p>
+</div>
+
+<div class="timeline">
+
+<div class="event-box">
+<div class="date"></div>
+<div>
+<h3>Community Service Drive</h3>
+<p>
+A social initiative focused on helping
+local communities through volunteer work.
+</p>
+</div>
+</div>
+
+<div class="event-box">
+<div class="date"></div>
+<div>
+<h3>Youth Leadership Workshop</h3>
+<p>
+A session designed to develop leadership,
+communication and teamwork skills.
+</p>
+</div>
+</div>
+
+<div class="event-box">
+<div class="date"></div>
+<div>
+<h3>Environmental Campaign</h3>
+<p>
+Promoting sustainability through awareness
+and green activities.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<style>
+
+.timeline{
+    max-width:900px;
+    margin:auto;
+}
+
+.event-box{
+    display:flex;
+    gap:30px;
+    background:white;
+    padding:30px;
+    margin-bottom:25px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    border-left:6px solid #f7b731;
+    transition:.3s;
+}
+
+.event-box:hover{
+    transform:translateX(10px);
+}
+
+.date{
+    background:#005baa;
+    color:white;
+    padding:15px;
+    border-radius:15px;
+    height:max-content;
+    font-weight:bold;
+}
+
+.event-box h3{
+    color:#005baa;
+    margin-bottom:10px;
+}
+
+.event-box p{
+    color:#666;
+}
+
+@media(max-width:600px){
+    .event-box{
+        flex-direction:column;
+    }
+}
+
+</style>
+
+
+
+<!-- GALLERY SECTION -->
+
+<section id="gallery">
+
+<div class="heading">
+<h2>Gallery</h2>
+<p>Moments of service and fellowship</p>
+</div>
+
+<div class="gallery">
+
+<img src="Images/PROJECTS/P.jpg" alt="Project photo 1">
+<img src="Images/PROJECTS/P1.jpeg" alt="Project photo 2">
+<img src="Images/PROJECTS/P2.jpeg" alt="Project photo 3">
+<img src="Images/PROJECTS/P3.jpeg" alt="Project photo 4">
+<img src="Images/PROJECTS/P4.jpeg" alt="Project photo 5">
+<img src="Images/PROJECTS/P5.jpeg" alt="Project photo 6">
+<img src="Images/PROJECTS/P6.jpeg" alt="Project photo 7">
+<img src="Images/PROJECTS/r4.jpg" alt="Project photo 8">
+
+</div>
+
+</section>
+
+
+<style>
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+</style>
+
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+<div class="heading">
+<h2>Contact Us</h2>
+<p>Let's connect and create an impact together</p>
+</div>
+
+<div class="contact-box">
+
+<div class="contact-card">
+
+<h3>Rotaract Club of Mumbai Nova</h3>
+
+<p>
+📍 Mumbai, Maharashtra, India
+</p>
+
+<p>
+📧 Email: rcmn2627@gmail.com
+</p>
+
+<p>
+📱 Phone: +91 93213 13032
+</p>
+
+<div class="social">
+
+<a href="https://www.instagram.com/rcmnofficial?knvt=MXJubWcxZ3JvMmlyNw==">Instagram</a>
+
+<a href="https://www.linkedin.com/company/rotaract-club-of-mumbai-nova/">LinkedIn</a>
+
+<a href="https://www.facebook.com/share/1D9mSdKWXa/">Facebook</a>
+
+</div>
+
+</div>
+
+<form id="contactForm" novalidate>
+
+<input type="hidden" name="from_name" value="RCMN Website">
+
+<!-- Spam trap: real visitors never see or tick this -->
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<input type="text" name="subject" placeholder="Subject" required>
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit" id="submitBtn">
+Send Message
+</button>
+
+<p id="formStatus" role="alert" aria-live="polite"></p>
+
+</form>
+
+</div>
+
+</section>
+
+
+<style>
+
+.contact-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.contact-card{
+    background:linear-gradient(135deg,#005baa,#00a8ff);
+    color:white;
+    padding:45px;
+    border-radius:30px;
+    box-shadow:0 20px 50px rgba(0,91,170,.3);
+}
+
+.contact-card h3{
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.contact-card p{
+    margin-bottom:10px;
+}
+
+.social{
+    margin-top:25px;
+}
+
+.social a{
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,.2);
+    padding:10px 18px;
+    border-radius:30px;
+    margin:5px;
+    transition:.3s;
+}
+
+.social a:hover{
+    background:white;
+    color:#005baa;
+}
+
+form{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    background:#f1f5f9;
+    border-radius:15px;
+    font-size:16px;
+}
+
+textarea{
+    height:150px;
+    resize:none;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#005baa;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#f7b731;
+    color:#222;
+}
+
+button:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+}
+
+#formStatus{
+    margin-top:20px;
+    padding:0;
+    border-radius:12px;
+    font-weight:600;
+    display:none;
+}
+
+#formStatus.success,
+#formStatus.error{
+    display:block;
+    padding:14px 18px;
+}
+
+#formStatus.success{
+    background:#e6f9ee;
+    color:#157347;
+}
+
+#formStatus.error{
+    background:#fdecec;
+    color:#b42318;
+}
+
+@media(max-width:800px){
+    .contact-box{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-content">
+
+<h2>
+Rotaract Club of Mumbai Nova
+</h2>
+
+<p>
+Service • Fellowship • Leadership
+</p>
+
+<p>
+© 2026 Rotaract Club of Mumbai Nova.
+All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+
+<style>
+
+footer{
+    background:#071a2d;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h2{
+    color:#f7b731;
+    margin-bottom:15px;
+}
+
+footer p{
+    opacity:.8;
+    margin:10px;
+}
+
+</style>
+
+
+
+<!-- EXTRA SCROLL ANIMATION -->
+
+<style>
+
+section{
+    animation:appear linear;
+    animation-timeline:view();
+    animation-range:entry 0% cover 30%;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+
+<script>
+
+// PASTE YOUR WEB3FORMS ACCESS KEY BETWEEN THE QUOTES (the only place you need to change)
+// Get it free at https://web3forms.com using rcmn2627@gmail.com
+const ACCESS_KEY = "97117a0f-579c-4c49-b412-b9c679508821";
+
+const form = document.getElementById("contactForm");
+const submitBtn = document.getElementById("submitBtn");
+const statusBox = document.getElementById("formStatus");
+
+function showStatus(type, message){
+    statusBox.className = type;
+    statusBox.textContent = message;
+}
+
+form.addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    const data = new FormData(form);
+    const name = data.get("name").trim();
+    const email = data.get("email").trim();
+    const subject = data.get("subject").trim();
+    const message = data.get("message").trim();
+
+    // Validation
+    if(!name || !email || !subject || !message){
+        showStatus("error", "Please fill in all the fields.");
+        return;
+    }
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!emailPattern.test(email)){
+        showStatus("error", "Please enter a valid email address.");
+        return;
+    }
+
+    if(ACCESS_KEY === "YOUR_ACCESS_KEY_HERE"){
+        showStatus("error", "Form is not set up yet. Add your Web3Forms access key.");
+        return;
+    }
+
+    // Sending
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending...";
+    statusBox.className = "";
+
+    try{
+
+        const response = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+            },
+            body: JSON.stringify({ ...Object.fromEntries(data), access_key: ACCESS_KEY })
+        });
+
+        const result = await response.json();
+
+        if(response.ok && result.success){
+            showStatus("success", "Thank you! Your message has been sent. We will get back to you soon.");
+            form.reset();
+        }else{
+            showStatus("error", result.message || "Something went wrong. Please try again.");
+        }
+
+    }catch(error){
+        showStatus("error", "Network error. Please check your connection and try again.");
+    }finally{
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Send Message";
+    }
+
+});
+
+</script>
+
+</body>
+
+</html>
